@@ -1,5 +1,6 @@
-# Testing Check List
+The following are the things that must be tested.
 
+---
 
 ### Expenses Module
 
